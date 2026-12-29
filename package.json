@@ -1,0 +1,14 @@
+{
+  "name": "z0-startos",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "i18n": "node scripts/i18n-dict.mjs",
+    "i18n:check": "node scripts/i18n-dict.mjs --check && node scripts/i18n-verify.mjs"
+  },
+  "dependencies": {
+    "@start9labs/start-sdk": "5.0.1"
+  },
+  "overrides": {
+    "@start9labs/start-sdk": "$@start9labs/start-sdk"
+  }
+}
